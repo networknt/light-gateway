@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/light-gateway/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([edd1237](https://github.com/networknt/light-gateway/commit/edd12374b555af0848d546ffe47896e0cd014aa2)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([4a7e670](https://github.com/networknt/light-gateway/commit/4a7e6703c46e1ee8c37eb87cc41a1a07868ea5ce)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/light-gateway/tree/2.4.1) (2026-10-11)
 
 **Commits:**
