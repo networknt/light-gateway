@@ -92,7 +92,7 @@
         <version.lambda-events>3.16.1</version.lambda-events>
         <version.lambda-awssdk>2.59.5</version.lambda-awssdk>
         <version.junit>6.1.3</version.junit>
-        <version.mockito>5.24.0</version.mockito>
+        <version.mockito>5.25.0</version.mockito>
         <version.undertow>2.4.4.Final</version.undertow>
         <version.json-schema-validator>2.0.8</version.json-schema-validator>
         <version.logstash>8.1</version.logstash>
